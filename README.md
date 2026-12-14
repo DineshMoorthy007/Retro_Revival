@@ -179,4 +179,4 @@ ai-frogger/
 - **Master Frogger**: Reach Advanced skill level
 - **Survivor**: Survive 10 consecutive crossings
 
-Enjoy your enhanced Frogger experience! 🐸✨
+Enjoy your enhanced Frogger experience!
