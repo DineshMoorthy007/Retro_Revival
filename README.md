@@ -10,7 +10,7 @@ A modern take on the classic 1981 Frogger game with advanced AI features and ret
 - Progressive difficulty with multiple levels
 - Lives system and scoring
 
-### 🤖 AI Enhancements
+### AI Enhancements
 
 #### 1. Adaptive Traffic & River Flow
 - **Smart Traffic**: AI learns your crossing patterns and adjusts car density/speed
